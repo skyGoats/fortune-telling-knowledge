@@ -1,0 +1,572 @@
+[
+  {
+    "title": "三命通會/卷一",
+    "url": "https://zh.wikisource.org/wiki/%E4%B8%89%E5%91%BD%E9%80%9A%E6%9C%83/%E5%8D%B7%E4%B8%80",
+    "file": "bazi.txt",
+    "characters": 26716
+  },
+  {
+    "title": "三命通會/卷二",
+    "url": "https://zh.wikisource.org/wiki/%E4%B8%89%E5%91%BD%E9%80%9A%E6%9C%83/%E5%8D%B7%E4%BA%8C",
+    "file": "bazi.txt",
+    "characters": 22699
+  },
+  {
+    "title": "三命通會/卷三",
+    "url": "https://zh.wikisource.org/wiki/%E4%B8%89%E5%91%BD%E9%80%9A%E6%9C%83/%E5%8D%B7%E4%B8%89",
+    "file": "bazi.txt",
+    "characters": 22250
+  },
+  {
+    "title": "三命通會/卷四",
+    "url": "https://zh.wikisource.org/wiki/%E4%B8%89%E5%91%BD%E9%80%9A%E6%9C%83/%E5%8D%B7%E5%9B%9B",
+    "file": "bazi.txt",
+    "characters": 14532
+  },
+  {
+    "title": "三命通會/卷五",
+    "url": "https://zh.wikisource.org/wiki/%E4%B8%89%E5%91%BD%E9%80%9A%E6%9C%83/%E5%8D%B7%E4%BA%94",
+    "file": "bazi.txt",
+    "characters": 10381
+  },
+  {
+    "title": "三命通會/卷六",
+    "url": "https://zh.wikisource.org/wiki/%E4%B8%89%E5%91%BD%E9%80%9A%E6%9C%83/%E5%8D%B7%E5%85%AD",
+    "file": "bazi.txt",
+    "characters": 35605
+  },
+  {
+    "title": "三命通會/卷七",
+    "url": "https://zh.wikisource.org/wiki/%E4%B8%89%E5%91%BD%E9%80%9A%E6%9C%83/%E5%8D%B7%E4%B8%83",
+    "file": "bazi.txt",
+    "characters": 14087
+  },
+  {
+    "title": "三命通會/卷八",
+    "url": "https://zh.wikisource.org/wiki/%E4%B8%89%E5%91%BD%E9%80%9A%E6%9C%83/%E5%8D%B7%E5%85%AB",
+    "file": "bazi.txt",
+    "characters": 29066
+  },
+  {
+    "title": "三命通會/卷九",
+    "url": "https://zh.wikisource.org/wiki/%E4%B8%89%E5%91%BD%E9%80%9A%E6%9C%83/%E5%8D%B7%E4%B9%9D",
+    "file": "bazi.txt",
+    "characters": 29270
+  },
+  {
+    "title": "增刪卜易",
+    "url": "https://zh.wikisource.org/wiki/%E5%A2%9E%E5%88%AA%E5%8D%9C%E6%98%93",
+    "file": "liuyao.txt",
+    "characters": 128433
+  },
+  {
+    "title": "The Pictorial Key to the Tarot/Preface",
+    "url": "https://en.wikisource.org/wiki/The_Pictorial_Key_to_the_Tarot/Preface",
+    "file": "tarot.txt",
+    "characters": 5095
+  },
+  {
+    "title": "The Pictorial Key to the Tarot/Part 1",
+    "url": "https://en.wikisource.org/wiki/The_Pictorial_Key_to_the_Tarot/Part_1",
+    "file": "tarot.txt",
+    "characters": 59891
+  },
+  {
+    "title": "The Pictorial Key to the Tarot/Part 2",
+    "url": "https://en.wikisource.org/wiki/The_Pictorial_Key_to_the_Tarot/Part_2",
+    "file": "tarot.txt",
+    "characters": 49726
+  },
+  {
+    "title": "The Pictorial Key to the Tarot/Part 3",
+    "url": "https://en.wikisource.org/wiki/The_Pictorial_Key_to_the_Tarot/Part_3",
+    "file": "tarot.txt",
+    "characters": 63687
+  },
+  {
+    "title": "The Pictorial Key to the Tarot/Bibliography",
+    "url": "https://en.wikisource.org/wiki/The_Pictorial_Key_to_the_Tarot/Bibliography",
+    "file": "tarot.txt",
+    "characters": 27559
+  },
+  {
+    "title": "紫微斗數全書/全覽",
+    "url": "https://zh.wikisource.org/wiki/%E7%B4%AB%E5%BE%AE%E6%96%97%E6%95%B8%E5%85%A8%E6%9B%B8/%E5%85%A8%E8%A6%BD",
+    "file": "ziwei.txt",
+    "characters": 70424
+  },
+  {
+    "title": "梅花易數/卷一",
+    "url": "https://zh.wikisource.org/wiki/%E6%A2%85%E8%8A%B1%E6%98%93%E6%95%B8/%E5%8D%B7%E4%B8%80",
+    "file": "meihua.txt",
+    "characters": 11152
+  },
+  {
+    "title": "梅花易數/卷二",
+    "url": "https://zh.wikisource.org/wiki/%E6%A2%85%E8%8A%B1%E6%98%93%E6%95%B8/%E5%8D%B7%E4%BA%8C",
+    "file": "meihua.txt",
+    "characters": 15984
+  },
+  {
+    "title": "梅花易數/卷三",
+    "url": "https://zh.wikisource.org/wiki/%E6%A2%85%E8%8A%B1%E6%98%93%E6%95%B8/%E5%8D%B7%E4%B8%89",
+    "file": "meihua.txt",
+    "characters": 11329
+  },
+  {
+    "title": "周易/彖",
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E5%BD%96",
+    "file": "zhouyi.txt",
+    "characters": 4390
+  },
+  {
+    "title": "周易/大象",
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E5%A4%A7%E8%B1%A1",
+    "file": "zhouyi.txt",
+    "characters": 1298
+  },
+  {
+    "title": "周易/小象",
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E5%B0%8F%E8%B1%A1",
+    "file": "zhouyi.txt",
+    "characters": 6343
+  },
+  {
+    "title": "周易/文言",
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E6%96%87%E8%A8%80",
+    "file": "zhouyi.txt",
+    "characters": 2774
+  },
+  {
+    "title": "周易/繫辭上",
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E7%B9%AB%E8%BE%AD%E4%B8%8A",
+    "file": "zhouyi.txt",
+    "characters": 2921
+  },
+  {
+    "title": "周易/繫辭下",
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E7%B9%AB%E8%BE%AD%E4%B8%8B",
+    "file": "zhouyi.txt",
+    "characters": 2787
+  },
+  {
+    "title": "周易/說卦",
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E8%AA%AA%E5%8D%A6",
+    "file": "zhouyi.txt",
+    "characters": 1349
+  },
+  {
+    "title": "周易/序卦",
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E5%BA%8F%E5%8D%A6",
+    "file": "zhouyi.txt",
+    "characters": 1283
+  },
+  {
+    "title": "周易/雜卦",
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E9%9B%9C%E5%8D%A6",
+    "file": "zhouyi.txt",
+    "characters": 796
+  },
+  {
+    "title": "周易/乾",
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E4%B9%BE",
+    "file": "zhouyi.txt",
+    "characters": 1385
+  },
+  {
+    "title": "周易/夬",
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E5%A4%AC",
+    "file": "zhouyi.txt",
+    "characters": 326
+  },
+  {
+    "title": "周易/大有",
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E5%A4%A7%E6%9C%89",
+    "file": "zhouyi.txt",
+    "characters": 300
+  },
+  {
+    "title": "周易/大壯",
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E5%A4%A7%E5%A3%AF",
+    "file": "zhouyi.txt",
+    "characters": 285
+  },
+  {
+    "title": "周易/小畜",
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E5%B0%8F%E7%95%9C",
+    "file": "zhouyi.txt",
+    "characters": 301
+  },
+  {
+    "title": "周易/需",
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E9%9C%80",
+    "file": "zhouyi.txt",
+    "characters": 310
+  },
+  {
+    "title": "周易/大畜",
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E5%A4%A7%E7%95%9C",
+    "file": "zhouyi.txt",
+    "characters": 273
+  },
+  {
+    "title": "周易/泰",
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E6%B3%B0",
+    "file": "zhouyi.txt",
+    "characters": 331
+  },
+  {
+    "title": "周易/履",
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E5%B1%A5",
+    "file": "zhouyi.txt",
+    "characters": 289
+  },
+  {
+    "title": "周易/兌",
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E5%85%8C",
+    "file": "zhouyi.txt",
+    "characters": 232
+  },
+  {
+    "title": "周易/睽",
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E7%9D%BD",
+    "file": "zhouyi.txt",
+    "characters": 347
+  },
+  {
+    "title": "周易/歸妹",
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E6%AD%B8%E5%A6%B9",
+    "file": "zhouyi.txt",
+    "characters": 316
+  },
+  {
+    "title": "周易/中孚",
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E4%B8%AD%E5%AD%9A",
+    "file": "zhouyi.txt",
+    "characters": 296
+  },
+  {
+    "title": "周易/節",
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E7%AF%80",
+    "file": "zhouyi.txt",
+    "characters": 257
+  },
+  {
+    "title": "周易/損",
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E6%90%8D",
+    "file": "zhouyi.txt",
+    "characters": 325
+  },
+  {
+    "title": "周易/臨",
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E8%87%A8",
+    "file": "zhouyi.txt",
+    "characters": 255
+  },
+  {
+    "title": "周易/同人",
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E5%90%8C%E4%BA%BA",
+    "file": "zhouyi.txt",
+    "characters": 324
+  },
+  {
+    "title": "周易/革",
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E9%9D%A9",
+    "file": "zhouyi.txt",
+    "characters": 313
+  },
+  {
+    "title": "周易/離",
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E9%9B%A2",
+    "file": "zhouyi.txt",
+    "characters": 285
+  },
+  {
+    "title": "周易/豐",
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E8%B1%90",
+    "file": "zhouyi.txt",
+    "characters": 358
+  },
+  {
+    "title": "周易/家人",
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E5%AE%B6%E4%BA%BA",
+    "file": "zhouyi.txt",
+    "characters": 287
+  },
+  {
+    "title": "周易/既濟",
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E6%97%A2%E6%BF%9F",
+    "file": "zhouyi.txt",
+    "characters": 273
+  },
+  {
+    "title": "周易/賁",
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E8%B3%81",
+    "file": "zhouyi.txt",
+    "characters": 281
+  },
+  {
+    "title": "周易/明夷",
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E6%98%8E%E5%A4%B7",
+    "file": "zhouyi.txt",
+    "characters": 304
+  },
+  {
+    "title": "周易/无妄",
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E6%97%A0%E5%A6%84",
+    "file": "zhouyi.txt",
+    "characters": 292
+  },
+  {
+    "title": "周易/隨",
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E9%9A%A8",
+    "file": "zhouyi.txt",
+    "characters": 275
+  },
+  {
+    "title": "周易/噬嗑",
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E5%99%AC%E5%97%91",
+    "file": "zhouyi.txt",
+    "characters": 255
+  },
+  {
+    "title": "周易/震",
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E9%9C%87",
+    "file": "zhouyi.txt",
+    "characters": 319
+  },
+  {
+    "title": "周易/益",
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E7%9B%8A",
+    "file": "zhouyi.txt",
+    "characters": 346
+  },
+  {
+    "title": "周易/屯",
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E5%B1%AF",
+    "file": "zhouyi.txt",
+    "characters": 313
+  },
+  {
+    "title": "周易/頤",
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E9%A0%A4",
+    "file": "zhouyi.txt",
+    "characters": 288
+  },
+  {
+    "title": "周易/復",
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E5%BE%A9",
+    "file": "zhouyi.txt",
+    "characters": 300
+  },
+  {
+    "title": "周易/姤",
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E5%A7%A4",
+    "file": "zhouyi.txt",
+    "characters": 300
+  },
+  {
+    "title": "周易/大過",
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E5%A4%A7%E9%81%8E",
+    "file": "zhouyi.txt",
+    "characters": 276
+  },
+  {
+    "title": "周易/鼎",
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E9%BC%8E",
+    "file": "zhouyi.txt",
+    "characters": 307
+  },
+  {
+    "title": "周易/恒",
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E6%81%92",
+    "file": "zhouyi.txt",
+    "characters": 330
+  },
+  {
+    "title": "周易/巽",
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E5%B7%BD",
+    "file": "zhouyi.txt",
+    "characters": 274
+  },
+  {
+    "title": "周易/井",
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E4%BA%95",
+    "file": "zhouyi.txt",
+    "characters": 290
+  },
+  {
+    "title": "周易/蠱",
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E8%A0%B1",
+    "file": "zhouyi.txt",
+    "characters": 274
+  },
+  {
+    "title": "周易/升",
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E5%8D%87",
+    "file": "zhouyi.txt",
+    "characters": 249
+  },
+  {
+    "title": "周易/訟",
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E8%A8%9F",
+    "file": "zhouyi.txt",
+    "characters": 330
+  },
+  {
+    "title": "周易/困",
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E5%9B%B0",
+    "file": "zhouyi.txt",
+    "characters": 380
+  },
+  {
+    "title": "周易/未濟",
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E6%9C%AA%E6%BF%9F",
+    "file": "zhouyi.txt",
+    "characters": 287
+  },
+  {
+    "title": "周易/解",
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E8%A7%A3",
+    "file": "zhouyi.txt",
+    "characters": 322
+  },
+  {
+    "title": "周易/渙",
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E6%B8%99",
+    "file": "zhouyi.txt",
+    "characters": 254
+  },
+  {
+    "title": "周易/坎",
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E5%9D%8E",
+    "file": "zhouyi.txt",
+    "characters": 330
+  },
+  {
+    "title": "周易/蒙",
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E8%92%99",
+    "file": "zhouyi.txt",
+    "characters": 309
+  },
+  {
+    "title": "周易/師",
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E5%B8%AB",
+    "file": "zhouyi.txt",
+    "characters": 298
+  },
+  {
+    "title": "周易/遯",
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E9%81%AF",
+    "file": "zhouyi.txt",
+    "characters": 256
+  },
+  {
+    "title": "周易/咸",
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E5%92%B8",
+    "file": "zhouyi.txt",
+    "characters": 302
+  },
+  {
+    "title": "周易/旅",
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E6%97%85",
+    "file": "zhouyi.txt",
+    "characters": 315
+  },
+  {
+    "title": "周易/小過",
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E5%B0%8F%E9%81%8E",
+    "file": "zhouyi.txt",
+    "characters": 356
+  },
+  {
+    "title": "周易/漸",
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E6%BC%B8",
+    "file": "zhouyi.txt",
+    "characters": 312
+  },
+  {
+    "title": "周易/蹇",
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E8%B9%87",
+    "file": "zhouyi.txt",
+    "characters": 275
+  },
+  {
+    "title": "周易/艮",
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E8%89%AE",
+    "file": "zhouyi.txt",
+    "characters": 303
+  },
+  {
+    "title": "周易/謙",
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E8%AC%99",
+    "file": "zhouyi.txt",
+    "characters": 289
+  },
+  {
+    "title": "周易/否",
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E5%90%A6",
+    "file": "zhouyi.txt",
+    "characters": 297
+  },
+  {
+    "title": "周易/萃",
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E8%90%83",
+    "file": "zhouyi.txt",
+    "characters": 325
+  },
+  {
+    "title": "周易/晉",
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E6%99%89",
+    "file": "zhouyi.txt",
+    "characters": 295
+  },
+  {
+    "title": "周易/豫",
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E8%B1%AB",
+    "file": "zhouyi.txt",
+    "characters": 304
+  },
+  {
+    "title": "周易/觀",
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E8%A7%80",
+    "file": "zhouyi.txt",
+    "characters": 263
+  },
+  {
+    "title": "周易/比",
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E6%AF%94",
+    "file": "zhouyi.txt",
+    "characters": 303
+  },
+  {
+    "title": "周易/剝",
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E5%89%9D",
+    "file": "zhouyi.txt",
+    "characters": 265
+  },
+  {
+    "title": "周易/坤",
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E5%9D%A4",
+    "file": "zhouyi.txt",
+    "characters": 709
+  },
+  {
+    "title": "三命通會/卷10",
+    "url": "https://www.shidianguji.com/zh/book/NGJ89241199902970167139/chapter/1lvorgdb6ll3a",
+    "file": "bazi.txt",
+    "characters": 25119
+  },
+  {
+    "title": "三命通會/卷11",
+    "url": "https://www.shidianguji.com/zh/book/NGJ89241199902970167139/chapter/1lvorgn788hti",
+    "file": "bazi.txt",
+    "characters": 29729
+  },
+  {
+    "title": "三命通會/卷12",
+    "url": "https://www.shidianguji.com/zh/book/NGJ89241199902970167139/chapter/1lvorgxev4vna",
+    "file": "bazi.txt",
+    "characters": 55470
+  }
+]
